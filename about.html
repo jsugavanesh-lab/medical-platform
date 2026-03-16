@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediFlow | About Us</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        .hero-about {
+            padding: 120px 0 80px;
+            background: linear-gradient(rgba(13, 110, 253, 0.1), rgba(32, 201, 151, 0.1));
+            text-align: center;
+        }
+
+        .mission-vision {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .mv-card {
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 20px;
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+        }
+
+        .mv-card:hover {
+            border-color: var(--primary-color);
+            transform: translateY(-5px);
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .team-member {
+            text-align: center;
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 20px;
+            border: 1px solid var(--border-color);
+        }
+
+        .team-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 20px;
+            border: 4px solid var(--primary-color);
+        }
+
+        @media (max-width: 768px) {
+            .hero-about { padding: 100px 0 60px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="container nav-content">
+            <a href="index.html" class="logo-container">
+                <img src="assets/logo.svg" alt="MediFlow Logo" class="logo-img">
+                <span class="logo">MediFlow</span>
+            </a>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home 1</a></li>
+                    <li><a href="home2.html">Home 2</a></li>
+                    <li><a href="about.html" class="active">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="dashboard.html" class="btn btn-primary" style="padding: 8px 15px; color: white;">Dashboard</a></li>
+                </ul>
+                <button class="theme-toggle" id="theme-toggle-btn">🌙</button>
+                <div class="hamburger">☰</div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-about">
+        <div class="container">
+            <h1 style="font-size: clamp(2rem, 5vw, 3.5rem);">About <span style="color: var(--primary-color);">MediFlow</span></h1>
+            <p style="max-width: 800px; margin: 0 auto;">Pioneering excellence in healthcare since 2010. We are dedicated to providing compassionate, high-quality medical services to our community.</p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 60px; align-items: center;">
+                <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&q=80&w=800" alt="Hospital" style="width: 100%; border-radius: 20px; box-shadow: var(--shadow);">
+                <div>
+                    <h2 style="color: var(--secondary-color);">Our Story</h2>
+                    <p>Founded on the principles of innovation and empathy, MediFlow started as a small community clinic and has grown into a leading medical platform. We've spent over a decade refining our approach to patient care, integrating the latest technology with a human touch.</p>
+                    <p>Today, we serve thousands of patients monthly, offering specialized services across multiple departments with a team of world-renowned doctors.</p>
+                </div>
+            </div>
+
+            <div class="mission-vision">
+                <div class="mv-card" style="display: flex; flex-direction: column; align-items: center; text-align: center;">
+                    <img src="https://images.unsplash.com/photo-1527613426441-4da17471b66d?w=200" alt="Mission" style="width: 80px; height: 80px; border-radius: 50%; object-fit: cover; margin-bottom: 20px;">
+                    <h3 style="color: var(--primary-color);">Our Mission</h3>
+                    <p>To deliver accessible, high-quality healthcare through innovative practices and compassionate care, ensuring the wellbeing of every patient we serve.</p>
+                </div>
+                <div class="mv-card" style="display: flex; flex-direction: column; align-items: center; text-align: center;">
+                    <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=200" alt="Vision" style="width: 80px; height: 80px; border-radius: 50%; object-fit: cover; margin-bottom: 20px;">
+                    <h3 style="color: var(--secondary-color);">Our Vision</h3>
+                    <p>To be the world's most trusted medical platform, recognized for medical excellence, patient safety, and transformative health solutions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background: var(--card-bg);">
+        <div class="container">
+            <div class="text-center">
+                <h2>Medical Leadership</h2>
+                <p>Guided by professionals with decades of experience in global healthcare.</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-member">
+                    <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=400" alt="Dr. Sarah" class="team-img">
+                    <h3>Dr. Sarah Mitchell</h3>
+                    <p style="color: var(--primary-color); font-weight: 600;">Chief Medical Officer</p>
+                    <p>Specialist in Cardiology with over 20 years of experience in clinical leadership.</p>
+                </div>
+                <div class="team-member">
+                    <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&q=80&w=300&h=300" alt="Dr. James" class="team-img">
+                    <h3>Dr. James Wilson</h3>
+                    <p style="color: var(--primary-color); font-weight: 600;">Head of Surgery</p>
+                    <p>Pioneer in minimally invasive robotic surgery and medical innovation.</p>
+                </div>
+                <div class="team-member">
+                    <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&q=80&w=300&h=300" alt="Dr. Elena" class="team-img">
+                    <h3>Dr. Elena Rodriguez</h3>
+                    <p style="color: var(--primary-color); font-weight: 600;">Director of Research</p>
+                    <p>Leading our genomic medicine and AI-powered diagnostic research initiatives.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer style="background-color: var(--accent-color); color: white; padding: 60px 0;">
+        <div class="container">
+            <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px;">
+                <div>
+                    <a href="index.html" class="logo-container" style="margin-bottom: 20px;">
+                        <img src="assets/logo.svg" alt="MediFlow Logo" class="logo-img">
+                        <h2 style="color: white; margin: 0;">MediFlow</h2>
+                    </a>
+                    <p style="color: rgba(255,255,255,0.7);">Your health, our priority. Delivering excellence in healthcare since 2010.</p>
+                </div>
+                <div>
+                    <h3 style="color: white;">Quick Links</h3>
+                    <ul style="list-style: none;">
+                        <li><a href="about.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">About Us</a></li>
+                        <li><a href="services.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">Services</a></li>
+                        <li><a href="blog.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">Blog</a></li>
+                        <li><a href="contact.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 style="color: white;">Contact Info</h3>
+                    <p style="color: rgba(255,255,255,0.7);">📍 123 Medical Dr, Health City<br>📞 (555) 123-4567<br>✉️ contact@mediflow.com</p>
+                </div>
+                <div>
+                    <h3 style="color: white;">Newsletter</h3>
+                    <p style="color: rgba(255,255,255,0.7); margin-bottom: 15px;">Get the latest health updates and medical news delivered to your preferred platform.</p>
+                    <div style="display: flex; background: rgba(255,255,255,0.1); border-radius: 8px; padding: 5px;">
+                        <input type="email" placeholder="Your Email" style="flex: 1; padding: 10px; border: none; background: transparent; color: white; outline: none;">
+                        <button style="background: var(--primary-color); border: none; color: white; padding: 0 15px; border-radius: 6px; cursor: pointer;">→</button>
+                    </div>
+                </div>
+            </div>
+            <hr style="margin: 40px 0; border: 0; border-top: 1px solid rgba(255,255,255,0.1);">
+            <p class="text-center" style="margin: 0; color: rgba(255,255,255,0.5);">&copy; 2026 MediFlow Medical Platform. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

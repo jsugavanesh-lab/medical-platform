@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediFlow | Health Blog</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        .blog-hero {
+            padding: 120px 0 60px;
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+        }
+
+        .blog-hero h1 { color: white; }
+        .blog-hero p { color: rgba(255, 255, 255, 0.9); max-width: 600px; margin: 0 auto; }
+
+        .blog-layout {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        /* Sidebar styling */
+        .blog-sidebar {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .sidebar-widget {
+            background: var(--card-bg);
+            padding: 25px;
+            border-radius: 15px;
+            border: 1px solid var(--border-color);
+        }
+
+        .search-bar {
+            display: flex;
+            gap: 10px;
+        }
+
+        .search-bar input {
+            flex: 1;
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            background: var(--bg-color);
+            color: var(--text-color);
+        }
+
+        /* Post styling */
+        .blog-post {
+            background: var(--card-bg);
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+            margin-bottom: 40px;
+            transition: var(--transition);
+        }
+
+        .blog-post:hover {
+            box-shadow: var(--shadow);
+            transform: translateY(-5px);
+        }
+
+        .post-img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        .post-content {
+            padding: 30px;
+        }
+
+        .post-meta {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-bottom: 10px;
+        }
+
+        .read-more {
+            color: var(--primary-color);
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 15px;
+        }
+
+        .recent-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .recent-list li {
+            margin-bottom: 15px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .recent-list a {
+            text-decoration: none;
+            color: var(--text-color);
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+
+        /* Mobile specific layout order */
+        @media (max-width: 992px) {
+            .blog-layout {
+                grid-template-columns: 1fr;
+            }
+            
+            .blog-sidebar {
+                order: -1; /* Place search and recent articles ABOVE blog posts on mobile/tablet */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="container nav-content">
+            <a href="index.html" class="logo-container">
+                <img src="assets/logo.svg" alt="MediFlow Logo" class="logo-img">
+                <span class="logo">MediFlow</span>
+            </a>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home 1</a></li>
+                    <li><a href="home2.html">Home 2</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="blog.html" class="active">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="dashboard.html" class="btn btn-primary" style="padding: 8px 15px; color: white;">Dashboard</a></li>
+                </ul>
+                <button class="theme-toggle" id="theme-toggle-btn">🌙</button>
+                <div class="hamburger">☰</div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="blog-hero">
+        <div class="container">
+            <h1>Health & Wellness Blog</h1>
+            <p>Insights, tips, and news from our medical experts to help you live a better life.</p>
+        </div>
+    </header>
+
+    <main class="section">
+        <div class="container blog-layout">
+            
+            <!-- Blog Posts -->
+            <div class="blog-posts">
+                <article class="blog-post">
+                    <img src="https://images.unsplash.com/photo-1628352081506-83c43123ed6d?auto=format&fit=crop&q=80&w=1000" alt="Blog 1" class="post-img">
+                    <div class="post-content">
+                        <div class="post-meta">March 15, 2026 • Wellness • By Dr. Smith</div>
+                        <h2>10 Tips for Maintaining a Healthy Heart</h2>
+                        <p>Heart disease remains one of the leading causes of death worldwide. However, many risks can be managed with simple lifestyle changes. In this guide, we explore the top 10 habits you can start today...</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+
+                <article class="blog-post">
+                    <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&q=80&w=1000" alt="Blog 2" class="post-img">
+                    <div class="post-content">
+                        <div class="post-meta">March 10, 2026 • Nutrition • By Sarah Wellness</div>
+                        <h2>The Science of Sleep: Why it Matters</h2>
+                        <p>Are you getting enough restorative sleep? Understanding the different stages of sleep and how they impact your mental and physical health is crucial for long-term well-being...</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Sidebar (ABOVE posts on mobile/tablet) -->
+            <aside class="blog-sidebar">
+                <div class="sidebar-widget">
+                    <h3>Search Articles</h3>
+                    <div class="search-bar" style="margin-top: 15px;">
+                        <input type="text" placeholder="Search keywords...">
+                        <button class="btn btn-primary" style="padding: 10px 15px;">🔍</button>
+                    </div>
+                </div>
+
+                <div class="sidebar-widget">
+                    <h3>Recent Articles</h3>
+                    <ul class="recent-list" style="margin-top: 15px;">
+                        <li><a href="#">The Future of Telemedicine</a></li>
+                        <li><a href="#">Understanding Mental Health</a></li>
+                        <li><a href="#">Nutrition Guide for Seniors</a></li>
+                        <li><a href="#">How to Manage Stress at Work</a></li>
+                    </ul>
+                </div>
+
+                <div class="sidebar-widget">
+                    <h3>Categories</h3>
+                    <div class="flex gap-10" style="flex-wrap: wrap; margin-top: 15px;">
+                        <span style="background: var(--primary-color); color: white; padding: 5px 12px; border-radius: 20px; font-size: 0.8rem;">Wellness</span>
+                        <span style="background: var(--secondary-color); color: white; padding: 5px 12px; border-radius: 20px; font-size: 0.8rem;">Cardiology</span>
+                        <span style="background: var(--border-color); padding: 5px 12px; border-radius: 20px; font-size: 0.8rem;">Nutrition</span>
+                        <span style="background: var(--border-color); padding: 5px 12px; border-radius: 20px; font-size: 0.8rem;">Tech</span>
+                    </div>
+                </div>
+            </aside>
+
+        </div>
+    </main>
+
+    <footer style="background-color: var(--accent-color); color: white; padding: 60px 0;">
+        <div class="container">
+            <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px;">
+                <div>
+                    <a href="index.html" class="logo-container" style="margin-bottom: 20px;">
+                        <img src="assets/logo.svg" alt="MediFlow Logo" class="logo-img">
+                        <h2 style="color: white; margin: 0;">MediFlow</h2>
+                    </a>
+                    <p style="color: rgba(255,255,255,0.7);">Your health, our priority. Delivering excellence in healthcare since 2010.</p>
+                </div>
+                <div>
+                    <h3 style="color: white;">Quick Links</h3>
+                    <ul style="list-style: none;">
+                        <li><a href="about.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">About Us</a></li>
+                        <li><a href="services.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">Services</a></li>
+                        <li><a href="blog.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">Blog</a></li>
+                        <li><a href="contact.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 style="color: white;">Contact Info</h3>
+                    <p style="color: rgba(255,255,255,0.7);">📍 123 Medical Dr, Health City<br>📞 (555) 123-4567<br>✉️ contact@mediflow.com</p>
+                </div>
+                <div>
+                    <h3 style="color: white;">Newsletter</h3>
+                    <p style="color: rgba(255,255,255,0.7); margin-bottom: 15px;">Get the latest health updates and medical news delivered to your preferred platform.</p>
+                    <div style="display: flex; background: rgba(255,255,255,0.1); border-radius: 8px; padding: 5px;">
+                        <input type="email" placeholder="Your Email" style="flex: 1; padding: 10px; border: none; background: transparent; color: white; outline: none;">
+                        <button style="background: var(--primary-color); border: none; color: white; padding: 0 15px; border-radius: 6px; cursor: pointer;">→</button>
+                    </div>
+                </div>
+            </div>
+            <hr style="margin: 40px 0; border: 0; border-top: 1px solid rgba(255,255,255,0.1);">
+            <p class="text-center" style="margin: 0; color: rgba(255,255,255,0.5);">&copy; 2026 MediFlow Medical Platform. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

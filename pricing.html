@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediFlow | Pricing & Packages</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        .pricing-hero {
+            background: linear-gradient(rgba(13, 110, 253, 0.05), rgba(13, 110, 253, 0.1));
+            padding: 120px 0 60px;
+            text-align: center;
+        }
+
+        .pricing-grid {
+            margin-top: -30px;
+            align-items: stretch;
+        }
+
+        .pricing-list {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 40px;
+            text-align: left;
+        }
+
+        .pricing-list li {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 0.95rem;
+        }
+
+        .pricing-list li.excluded {
+            opacity: 0.4;
+        }
+
+        .price-value {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin: 20px 0;
+            color: var(--text-color);
+        }
+
+        .price-period {
+            font-size: 1rem;
+            color: var(--text-muted);
+            font-weight: 400;
+        }
+
+        .pricing-table-container {
+            overflow-x: auto;
+            margin-top: 50px;
+        }
+
+        .pricing-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: var(--card-bg);
+            border-radius: 15px;
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+        }
+
+        .pricing-table th, .pricing-table td {
+            padding: 20px;
+            text-align: left;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .pricing-table th {
+            background: rgba(var(--primary-rgb), 0.05);
+            font-weight: 700;
+        }
+
+        .check-icon {
+            color: var(--primary-color);
+            font-weight: bold;
+        }
+
+        .faq-section {
+            background-color: var(--card-bg);
+            border-radius: 20px;
+            padding: 40px;
+            margin-top: 60px;
+        }
+
+        .faq-item {
+            border-bottom: 1px solid var(--border-color);
+            padding: 20px 0;
+        }
+
+        .faq-question {
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .faq-answer {
+            padding-top: 15px;
+            color: var(--text-color);
+            opacity: 0.8;
+            display: none;
+        }
+
+        .faq-item.active .faq-answer {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="container nav-content">
+            <a href="index.html" class="logo-container">
+                <img src="assets/logo.svg" alt="MediFlow Logo" class="logo-img">
+                <span class="logo">MediFlow</span>
+            </a>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home 1</a></li>
+                    <li><a href="home2.html">Home 2</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="pricing.html" class="active">Pricing</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="dashboard.html" class="btn btn-primary" style="padding: 8px 15px; color: white;">Dashboard</a></li>
+                </ul>
+                <button class="theme-toggle" id="theme-toggle-btn">🌙</button>
+                <div class="hamburger">☰</div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="pricing-hero">
+        <div class="container">
+            <h1>Transparent <span style="color: var(--primary-color);">Pricing</span> for Peace of Mind</h1>
+            <p style="max-width: 700px; margin: 20px auto 0;">Quality healthcare should be accessible. Explore our comprehensive checkup packages and specialized service plans designed for your needs.</p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <div class="grid pricing-grid" style="grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));">
+                <!-- Standard Package -->
+                <div class="feature-card" style="text-align: center;">
+                    <h3 style="margin-bottom: 10px;">Essential Wellness</h3>
+                    <p style="color: var(--primary-color); font-weight: 600;">Basic Health Screening</p>
+                    <div class="price-value">$99 <span class="price-period">/visit</span></div>
+                    <ul class="pricing-list">
+                        <li><span>✅</span> Consultation with GP</li>
+                        <li><span>✅</span> Full Blood Count</li>
+                        <li><span>✅</span> Blood Pressure Check</li>
+                        <li><span>✅</span> BMI Analysis</li>
+                        <li class="excluded"><span>❌</span> Cardiac Stress Test</li>
+                    </ul>
+                    <div style="margin-top: auto;">
+                        <a href="#" class="btn btn-outline" style="width: 100%;">Choose Standard</a>
+                    </div>
+                </div>
+
+                <!-- Premium Package -->
+                <div class="feature-card" style="text-align: center; border: 2.5px solid var(--primary-color); transform: scale(1.05); position: relative; z-index: 10;">
+                    <div style="background: var(--primary-color); color: white; position: absolute; top: 0; left: 50%; transform: translateX(-50%); padding: 8px 25px; border-radius: 0 0 15px 15px; font-size: 0.75rem; font-weight: 800; letter-spacing: 0.5px;">MOST POPULAR</div>
+                    <h3 style="margin-bottom: 10px; margin-top: 20px;">Executive Gold</h3>
+                    <p style="color: var(--primary-color); font-weight: 600;">Comprehensive Checkup</p>
+                    <div class="price-value">$299 <span class="price-period">/visit</span></div>
+                    <ul class="pricing-list">
+                        <li><span>✅</span> Everything in Essential</li>
+                        <li><span>✅</span> Cardiac Stress Test</li>
+                        <li><span>✅</span> Ultrasound Imaging</li>
+                        <li><span>✅</span> Dental Consultation</li>
+                        <li class="excluded"><span>❌</span> Full Body MRI</li>
+                    </ul>
+                    <div style="margin-top: auto;">
+                        <a href="#" class="btn btn-primary" style="width: 100%;">Choose Gold</a>
+                    </div>
+                </div>
+
+                <!-- Executive Package -->
+                <div class="feature-card" style="text-align: center;">
+                    <h3 style="margin-bottom: 10px;">Platinum Premier</h3>
+                    <p style="color: var(--primary-color); font-weight: 600;">Full Diagnostic Suite</p>
+                    <div class="price-value">$499 <span class="price-period">/visit</span></div>
+                    <ul class="pricing-list">
+                        <li><span>✅</span> Everything in Gold</li>
+                        <li><span>✅</span> Full Body MRI</li>
+                        <li><span>✅</span> Genetic Screening</li>
+                        <li><span>✅</span> Nutritional Counseling</li>
+                        <li><span>✅</span> Personalized Health Plan</li>
+                    </ul>
+                    <div style="margin-top: auto;">
+                        <a href="#" class="btn btn-outline" style="width: 100%;">Choose Platinum</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Comparison Table -->
+            <div class="pricing-table-container">
+                <table class="pricing-table">
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>Essential</th>
+                            <th>Gold</th>
+                            <th>Platinum</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Consultation Time</td>
+                            <td>15 Mins</td>
+                            <td>30 Mins</td>
+                            <td>60 Mins</td>
+                        </tr>
+                        <tr>
+                            <td>Lab Panels</td>
+                            <td>Basic (5)</td>
+                            <td>Standard (12)</td>
+                            <td>Pro (25+)</td>
+                        </tr>
+                        <tr>
+                            <td>Imaging</td>
+                            <td>X-Ray Only</td>
+                            <td>Ultrasound</td>
+                            <td>MRI / CT</td>
+                        </tr>
+                        <tr>
+                            <td>Digital Records</td>
+                            <td><span class="check-icon">✓</span></td>
+                            <td><span class="check-icon">✓</span></td>
+                            <td><span class="check-icon">✓</span></td>
+                        </tr>
+                        <tr>
+                            <td>Priority Support</td>
+                            <td>Normal</td>
+                            <td>Priority</td>
+                            <td>24/7 Concierge</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Billing FAQs -->
+            <div class="faq-section">
+                <div class="text-center mb-50">
+                    <h2>Billing & Insurance FAQ</h2>
+                    <p>Everything you need to know about payments and coverage.</p>
+                </div>
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <div class="faq-question">Do you accept my insurance? <span class="faq-toggle">+</span></div>
+                        <div class="faq-answer">We partner with over 50 major insurance providers. You can verify your specific coverage during the booking process or by entering your member ID in the dashboard.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Are there any hidden fees? <span class="faq-toggle">+</span></div>
+                        <div class="faq-answer">No. All our package prices are all-inclusive of the services listed. If further tests are required outside the package, you will be notified and asked for consent before proceeding.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Can I pay in installments? <span class="faq-toggle">+</span></div>
+                        <div class="faq-answer">Yes, we offer flexible payment plans for our Gold and Platinum packages through our banking partners. These can be set up directly at the clinic.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer style="background-color: var(--accent-color); color: white; padding: 60px 0;">
+        <div class="container">
+            <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px;">
+                <div>
+                    <a href="index.html" class="logo-container" style="margin-bottom: 20px;">
+                        <img src="assets/logo.svg" alt="MediFlow Logo" class="logo-img">
+                        <h2 style="color: white; margin: 0;">MediFlow</h2>
+                    </a>
+                    <p style="color: rgba(255,255,255,0.7);">Your health, our priority. Delivering excellence in healthcare since 2010.</p>
+                </div>
+                <div>
+                    <h3 style="color: white;">Quick Links</h3>
+                    <ul style="list-style: none;">
+                        <li><a href="about.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">About Us</a></li>
+                        <li><a href="services.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">Services</a></li>
+                        <li><a href="pricing.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">Pricing</a></li>
+                        <li><a href="blog.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">Blog</a></li>
+                        <li><a href="contact.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 style="color: white;">Contact Info</h3>
+                    <p style="color: rgba(255,255,255,0.7);">📍 123 Medical Dr, Health City<br>📞 (555) 123-4567<br>✉️ contact@mediflow.com</p>
+                </div>
+                <div>
+                    <h3 style="color: white;">Newsletter</h3>
+                    <p style="color: rgba(255,255,255,0.7); margin-bottom: 15px;">Get the latest health updates and medical news delivered to your preferred platform.</p>
+                    <div style="display: flex; background: rgba(255,255,255,0.1); border-radius: 8px; padding: 5px;">
+                        <input type="email" placeholder="Your Email" style="flex: 1; padding: 10px; border: none; background: transparent; color: white; outline: none;">
+                        <button style="background: var(--primary-color); border: none; color: white; padding: 0 15px; border-radius: 6px; cursor: pointer;">→</button>
+                    </div>
+                </div>
+            </div>
+            <hr style="margin: 40px 0; border: 0; border-top: 1px solid rgba(255,255,255,0.1);">
+            <p class="text-center" style="margin: 0; color: rgba(255,255,255,0.5);">&copy; 2026 MediFlow Medical Platform. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        // FAQ Toggle
+        document.querySelectorAll('.faq-question').forEach(button => {
+            button.addEventListener('click', () => {
+                const item = button.parentElement;
+                item.classList.toggle('active');
+                button.querySelector('.faq-toggle').textContent = item.classList.contains('active') ? '-' : '+';
+            });
+        });
+    </script>
+</body>
+</html>

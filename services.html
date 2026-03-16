@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediFlow | Our Services</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        .service-header {
+            padding: 120px 0 60px;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            text-align: center;
+        }
+
+        .service-header h1 { color: white; font-size: 3rem; }
+        .service-header p { color: rgba(255,255,255,0.9); max-width: 600px; margin: 0 auto; }
+
+        .service-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            margin-bottom: 80px;
+        }
+
+        .service-section:nth-child(even) .service-content { order: 2; }
+        .service-section:nth-child(even) .service-image { order: 1; }
+
+        .service-image {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+        }
+
+        .service-icon {
+            margin-bottom: 20px;
+        }
+
+        .service-icon img {
+            width: 60px;
+            height: 60px;
+            object-fit: contain;
+        }
+
+        @media (max-width: 768px) {
+            .service-section {
+                grid-template-columns: 1fr;
+                text-align: center;
+                gap: 30px;
+            }
+            .service-section:nth-child(even) .service-content { order: 1; }
+            .service-section:nth-child(even) .service-image { order: 2; }
+            .service-image { height: 250px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="container nav-content">
+            <a href="index.html" class="logo-container">
+                <img src="assets/logo.svg" alt="MediFlow Logo" class="logo-img">
+                <span class="logo">MediFlow</span>
+            </a>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home 1</a></li>
+                    <li><a href="home2.html">Home 2</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html" class="active">Services</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="dashboard.html" class="btn btn-primary" style="padding: 8px 15px; color: white;">Dashboard</a></li>
+                </ul>
+                <button class="theme-toggle" id="theme-toggle-btn">🌙</button>
+                <div class="hamburger">☰</div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="service-header">
+        <div class="container">
+            <h1>Our Comprehensive Services</h1>
+            <p>From preventive wellness to complex specialized treatments, we offer everything you need for a healthy life.</p>
+        </div>
+    </header>
+
+    <main class="section">
+        <div class="container">
+            
+            <!-- Pediatric Care -->
+            <div class="service-section">
+                <div class="service-content">
+                    <div class="service-icon">
+                        <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&q=80&w=200" alt="Pediatrics Icon">
+                    </div>
+                    <h2>Pediatric Wellness</h2>
+                    <p>Comprehensive care for children from birth through adolescence. We focus on growth development, nutrition, and early detection of medical conditions.</p>
+                    <p>Our child-friendly environment and compassionate team ensure that even the youngest patients feel at ease during their visits.</p>
+                    <a href="#" class="btn btn-outline">Learn More</a>
+                </div>
+                <img src="https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?auto=format&fit=crop&q=80&w=800" alt="Pediatrics" class="service-image">
+            </div>
+
+            <!-- Cardiology -->
+            <div class="service-section">
+                <div class="service-content">
+                    <div class="service-icon">
+                        <img src="https://images.unsplash.com/photo-1628348068343-c6a848d2b6dd?auto=format&fit=crop&q=80&w=200" alt="Cardiology Icon">
+                    </div>
+                    <h2>Advanced Cardiology</h2>
+                    <p>State-of-the-art heart care using the latest diagnostic tools and interventional procedures. We specialize in managing chronic heart conditions and preventive care.</p>
+                    <p>Our cardiology lab is equipped for stress tests, echocardiograms, and complex cardiovascular surgeries.</p>
+                    <a href="#" class="btn btn-outline">Learn More</a>
+                </div>
+                <img src="https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&q=80&w=800" alt="Cardiology" class="service-image">
+            </div>
+
+            <!-- Diagnostic Imaging -->
+            <div class="service-section">
+                <div class="service-content">
+                    <div class="service-icon">
+                        <img src="https://images.unsplash.com/photo-1583324113626-70df0f4deaab?auto=format&fit=crop&q=80&w=200" alt="Diagnostics Icon">
+                    </div>
+                    <h2>Precision Diagnostics</h2>
+                    <p>Fast and accurate imaging services including MRI, CT scans, and X-rays. Our high-resolution technology ensures clarity for even the most subtle findings.</p>
+                    <p>Results are typically processed within 24 hours and can be accessed directly through our secure patient portal.</p>
+                    <a href="#" class="btn btn-outline">Learn More</a>
+                </div>
+                <img src="https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&q=80&w=800" alt="Diagnostics" class="service-image">
+            </div>
+
+            <!-- Emergency Care -->
+            <div class="service-section">
+                <div class="service-content">
+                    <div class="service-icon">
+                        <img src="https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?w=200" alt="Emergency Icon">
+                    </div>
+                    <h2>24/7 Emergency Response</h2>
+                    <p>Reliable and immediate care for life-threatening situations. Our trauma-certified team is ready at any time of day or night.</p>
+                    <p>Equipped with dedicated surgical suites and rapid response protocols to ensure the best possible outcomes in critical moments.</p>
+                    <a href="#" class="btn btn-outline">Learn More</a>
+                </div>
+                <img src="https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?auto=format&fit=crop&q=80&w=800" alt="Emergency" class="service-image">
+            </div>
+
+            <!-- Mental Health -->
+            <div class="service-section">
+                <div class="service-content">
+                    <div class="service-icon">
+                        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&q=80&w=200" alt="Mental Health Icon">
+                    </div>
+                    <h2>Mental Health & Counseling</h2>
+                    <p>Comprehensive psychiatric care and therapy for individuals, couples, and families. We specialize in managing anxiety, depression, and complex neurological conditions.</p>
+                    <p>Our private and supportive environment ensures a safe space for healing and personal growth.</p>
+                    <a href="#" class="btn btn-outline">Learn More</a>
+                </div>
+                <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&q=80&w=800" alt="Mental Health" class="service-image">
+            </div>
+
+            <!-- Dental Services -->
+            <div class="service-section">
+                <div class="service-content">
+                    <div class="service-icon">
+                        <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&q=80&w=200" alt="Dentistry Icon">
+                    </div>
+                    <h2>General & Cosmetic Dentistry</h2>
+                    <p>From routine cleanings to advanced orthodontic and cosmetic procedures. We provide pain-free dental care using the latest laser technology and sedation dentistry.</p>
+                    <p>Our goal is to give you a healthy, confident smile through personalized treatment plans.</p>
+                    <a href="#" class="btn btn-outline">Learn More</a>
+                </div>
+                <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&q=80&w=800" alt="Dentistry" class="service-image">
+            </div>
+
+            <!-- Physical Therapy -->
+            <div class="service-section">
+                <div class="service-content">
+                    <div class="service-icon">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&q=80&w=200" alt="Physical Therapy Icon">
+                    </div>
+                    <h2>Physical Therapy & Rehab</h2>
+                    <p>Specialized rehabilitation for sports injuries, post-surgical recovery, and chronic pain management. Our programs are designed to restore mobility and strength.</p>
+                    <p>Equipped with a modern gym and hydrotherapy facilities for faster and more effective recovery.</p>
+                    <a href="#" class="btn btn-outline">Learn More</a>
+                </div>
+                <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&q=80&w=800" alt="Physical Therapy" class="service-image">
+            </div>
+
+            <!-- Dermatology -->
+            <div class="service-section">
+                <div class="service-content">
+                    <div class="service-icon">
+                        <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&q=80&w=200" alt="Dermatology Icon">
+                    </div>
+                    <h2>Advanced Dermatology</h2>
+                    <p>Expert care for skin, hair, and nail conditions. We offer both medical dermatology for serious skin issues and aesthetic treatments for rejuvenation.</p>
+                    <p>State-of-the-art laser treatments and non-invasive procedures for a wide range of dermatological needs.</p>
+                    <a href="#" class="btn btn-outline">Learn More</a>
+                </div>
+                <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&q=80&w=800" alt="Dermatology" class="service-image">
+            </div>
+
+            <!-- Laboratory Services -->
+            <div class="service-section">
+                <div class="service-content">
+                    <div class="service-icon">
+                        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=200" alt="Laboratory Icon">
+                    </div>
+                    <h2>Modern Laboratory Services</h2>
+                    <p>In-house clinical testing for fast and reliable results. We provide a full spectrum of blood tests, pathology, and genomic screening.</p>
+                    <p>Automated processing and digital results ensure that you and your doctor get the information you need, when you need it.</p>
+                    <a href="#" class="btn btn-outline">Learn More</a>
+                </div>
+                <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&q=80&w=800" alt="Laboratory" class="service-image">
+            </div>
+
+        </div>
+    </main>
+
+    <footer style="background-color: var(--accent-color); color: white; padding: 60px 0;">
+        <div class="container">
+            <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px;">
+                <div>
+                    <a href="index.html" class="logo-container" style="margin-bottom: 20px;">
+                        <img src="assets/logo.svg" alt="MediFlow Logo" class="logo-img">
+                        <h2 style="color: white; margin: 0;">MediFlow</h2>
+                    </a>
+                    <p style="color: rgba(255,255,255,0.7);">Your health, our priority. Delivering excellence in healthcare since 2010.</p>
+                </div>
+                <div>
+                    <h3 style="color: white;">Quick Links</h3>
+                    <ul style="list-style: none;">
+                        <li><a href="about.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">About Us</a></li>
+                        <li><a href="services.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">Services</a></li>
+                        <li><a href="pricing.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">Pricing</a></li>
+                        <li><a href="blog.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">Blog</a></li>
+                        <li><a href="contact.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 style="color: white;">Contact Info</h3>
+                    <p style="color: rgba(255,255,255,0.7);">📍 123 Medical Dr, Health City<br>📞 (555) 123-4567<br>✉️ contact@mediflow.com</p>
+                </div>
+                <div>
+                    <h3 style="color: white;">Newsletter</h3>
+                    <p style="color: rgba(255,255,255,0.7); margin-bottom: 15px;">Get the latest health updates and medical news delivered to your preferred platform.</p>
+                    <div style="display: flex; background: rgba(255,255,255,0.1); border-radius: 8px; padding: 5px;">
+                        <input type="email" placeholder="Your Email" style="flex: 1; padding: 10px; border: none; background: transparent; color: white; outline: none;">
+                        <button style="background: var(--primary-color); border: none; color: white; padding: 0 15px; border-radius: 6px; cursor: pointer;">→</button>
+                    </div>
+                </div>
+            </div>
+            <hr style="margin: 40px 0; border: 0; border-top: 1px solid rgba(255,255,255,0.1);">
+            <p class="text-center" style="margin: 0; color: rgba(255,255,255,0.5);">&copy; 2026 MediFlow Medical Platform. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

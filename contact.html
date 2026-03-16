@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediFlow | Contact Us</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        .contact-hero {
+            padding: 120px 0 60px;
+            background-color: var(--card-bg);
+            text-align: center;
+        }
+
+        .contact-wrapper {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .contact-form {
+            background: var(--bg-color);
+            padding: 40px;
+            border-radius: 20px;
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow);
+            margin-bottom: 60px;
+        }
+
+        .contact-details {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .contact-item {
+            padding: 20px;
+            background: var(--card-bg);
+            border-radius: 15px;
+            border: 1px solid var(--border-color);
+        }
+
+        .map-container {
+            width: 100%;
+            height: 450px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            border: 1px solid var(--border-color);
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            background: var(--card-bg);
+            color: var(--text-color);
+            outline: none;
+        }
+
+        @media (max-width: 768px) {
+            .form-row { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="container nav-content">
+            <a href="index.html" class="logo-container">
+                <img src="assets/logo.svg" alt="MediFlow Logo" class="logo-img">
+                <span class="logo">MediFlow</span>
+            </a>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home 1</a></li>
+                    <li><a href="home2.html">Home 2</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li><a href="dashboard.html" class="btn btn-primary" style="padding: 8px 15px; color: white;">Dashboard</a></li>
+                </ul>
+                <button class="theme-toggle" id="theme-toggle-btn">🌙</button>
+                <div class="hamburger">☰</div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="contact-hero">
+        <div class="container">
+            <h1>Get in Touch</h1>
+            <p>We're here to help and answer any questions you might have.</p>
+        </div>
+    </header>
+
+    <main class="section">
+        <div class="container contact-wrapper">
+            
+            <!-- ORDER: 1. Contact Form -->
+            <div class="contact-form">
+                <h2 class="text-center" style="margin-bottom: 30px;">Send us a Message</h2>
+                <form>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Full Name</label>
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email Address</label>
+                            <input type="email" placeholder="email@example.com" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Subject</label>
+                        <input type="text" placeholder="How can we help?" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea rows="5" placeholder="Your message here..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                </form>
+            </div>
+
+            <!-- ORDER: 2. Contact Details -->
+            <div class="contact-details">
+                <div class="contact-item">
+                    <div style="font-size: 2rem; margin-bottom: 10px;">📍</div>
+                    <h3>Location</h3>
+                    <p>123 Medical Dr, Health City, ST 12345</p>
+                </div>
+                <div class="contact-item">
+                    <div style="font-size: 2rem; margin-bottom: 10px;">📞</div>
+                    <h3>Phone</h3>
+                    <p>(555) 123-4567<br>Mon-Fri, 8am-8pm</p>
+                </div>
+                <div class="contact-item">
+                    <div style="font-size: 2rem; margin-bottom: 10px;">✉️</div>
+                    <h3>Email</h3>
+                    <p>contact@mediflow.com<br>support@mediflow.com</p>
+                </div>
+            </div>
+
+            <!-- ORDER: 3. Map -->
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.8354345093647!2d-122.41941548468254!3d37.77492951977!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085809c6c8f4455%3A0x806c1bd3058a69e7!2sSan%20Francisco%2C%20CA!5e0!3m2!1sen!2sus!4v1652391234567!5m2!1sen!2sus" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+        </div>
+    </main>
+
+    <footer style="background-color: var(--accent-color); color: white; padding: 60px 0;">
+        <div class="container">
+            <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px;">
+                <div>
+                    <a href="index.html" class="logo-container" style="margin-bottom: 20px;">
+                        <img src="assets/logo.svg" alt="MediFlow Logo" class="logo-img">
+                        <h2 style="color: white; margin: 0;">MediFlow</h2>
+                    </a>
+                    <p style="color: rgba(255,255,255,0.7);">Your health, our priority. Delivering excellence in healthcare since 2010.</p>
+                </div>
+                <div>
+                    <h3 style="color: white;">Quick Links</h3>
+                    <ul style="list-style: none;">
+                        <li><a href="about.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">About Us</a></li>
+                        <li><a href="services.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">Services</a></li>
+                        <li><a href="blog.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">Blog</a></li>
+                        <li><a href="contact.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 style="color: white;">Contact Info</h3>
+                    <p style="color: rgba(255,255,255,0.7);">📍 123 Medical Dr, Health City<br>📞 (555) 123-4567<br>✉️ contact@mediflow.com</p>
+                </div>
+                <div>
+                    <h3 style="color: white;">Newsletter</h3>
+                    <p style="color: rgba(255,255,255,0.7); margin-bottom: 15px;">Get the latest health updates and medical news delivered to your preferred platform.</p>
+                    <div style="display: flex; background: rgba(255,255,255,0.1); border-radius: 8px; padding: 5px;">
+                        <input type="email" placeholder="Your Email" style="flex: 1; padding: 10px; border: none; background: transparent; color: white; outline: none;">
+                        <button style="background: var(--primary-color); border: none; color: white; padding: 0 15px; border-radius: 6px; cursor: pointer;">→</button>
+                    </div>
+                </div>
+            </div>
+            <hr style="margin: 40px 0; border: 0; border-top: 1px solid rgba(255,255,255,0.1);">
+            <p class="text-center" style="margin: 0; color: rgba(255,255,255,0.5);">&copy; 2026 MediFlow Medical Platform. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

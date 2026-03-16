@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediFlow | Home 1</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* Hero-specific styles for Home 1 */
+        .hero-1 {
+            height: 100vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=2000') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding-top: 80px;
+        }
+
+        .hero-1 h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            color: white;
+            margin-bottom: 20px;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+
+        .hero-1 p {
+            font-size: 1.2rem;
+            color: rgba(255, 255, 255, 0.9);
+            max-width: 600px;
+            margin: 0 auto 30px;
+        }
+
+        .hero-btns {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+        }
+
+        /* Section styles */
+        .section-image-left {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .section-img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+            object-fit: cover;
+            height: 400px;
+        }
+
+        @media (max-width: 768px) {
+            .section-image-left {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            .hero-btns {
+                flex-direction: column;
+            }
+        }
+
+        /* Feature Cards */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-card {
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 15px;
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary-color);
+        }
+
+        .feature-icon {
+            margin-bottom: 25px;
+            width: 70px;
+            height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        .feature-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        /* FAQ Styles */
+        .faq-item {
+            border-bottom: 1px solid var(--border-color);
+            padding: 20px 0;
+        }
+        .faq-question {
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .faq-answer {
+            padding-top: 15px;
+            color: var(--text-color);
+            opacity: 0.8;
+            display: none;
+        }
+        .faq-item.active .faq-answer {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="container nav-content">
+            <a href="index.html" class="logo-container">
+                <img src="assets/logo.svg" alt="MediFlow Logo" class="logo-img">
+                <span class="logo">MediFlow</span>
+            </a>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home 1</a></li>
+                    <li><a href="home2.html">Home 2</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="dashboard.html" class="btn btn-primary" style="padding: 8px 15px; color: white;">Dashboard</a></li>
+                </ul>
+                <button class="theme-toggle" id="theme-toggle-btn">🌙</button>
+                <div class="hamburger">☰</div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-1">
+        <div class="container">
+            <h1>Expert Care for a <br><span style="color: var(--secondary-color);">Healthier</span> Life</h1>
+            <p>Providing world-class medical services with a focus on compassion, innovation, and patient-centered care.</p>
+            <div class="hero-btns">
+                <a href="#" class="btn btn-primary">Book Appointment</a>
+                <a href="services.html" class="btn btn-outline" style="border-color: white; color: white;">Our Services</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Section 2: Features -->
+    <section class="section">
+        <div class="container">
+            <div class="text-center mb-50">
+                <h2>Why Choose MediFlow?</h2>
+                <p>We combine advanced technology with expert medical professionals.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=200" alt="Facilities">
+                    </div>
+                    <h3>Modern Facilities</h3>
+                    <p>Equipped with the latest diagnostic and surgical technology for precise treatments.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=200" alt="Doctors">
+                    </div>
+                    <h3>Expert Doctors</h3>
+                    <p>Our team consists of board-certified specialists across all major medical fields.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?w=200" alt="Emergency">
+                    </div>
+                    <h3>24/7 Emergency</h3>
+                    <p>Instant care for critical situations with our round-the-clock emergency department.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: About (Image Section 1) -->
+    <section class="section" style="background-color: var(--card-bg);">
+        <div class="container section-image-left">
+            <img src="https://images.unsplash.com/photo-1581056771107-24ca5f033842?auto=format&fit=crop&q=80&w=800" alt="Doctor" class="section-img">
+            <div>
+                <h2>Dedicated to Your Wellbeing</h2>
+                <p>At MediFlow, we believe in a holistic approach to medicine. Our specialists work together to ensure you receive the most comprehensive care possible.</p>
+                <p>From routine checkups to specialized surgeries, your health is our priority. We utilize evidence-based practices to deliver results that matter.</p>
+                <a href="#" class="btn btn-secondary">Learn More About Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Statistics -->
+    <section class="section">
+        <div class="container">
+            <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px; text-align: center;">
+                <div>
+                    <h2 style="color: var(--primary-color); font-size: 3rem; margin-bottom: 0;">15k+</h2>
+                    <p>Happy Patients</p>
+                </div>
+                <div>
+                    <h2 style="color: var(--primary-color); font-size: 3rem; margin-bottom: 0;">250+</h2>
+                    <p>Expert Doctors</p>
+                </div>
+                <div>
+                    <h2 style="color: var(--primary-color); font-size: 3rem; margin-bottom: 0;">50+</h2>
+                    <p>Departments</p>
+                </div>
+                <div>
+                    <h2 style="color: var(--primary-color); font-size: 3rem; margin-bottom: 0;">100%</h2>
+                    <p>Quality Care</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Services Highlight (Image Section 2) -->
+    <section class="section" style="background-color: var(--card-bg);">
+        <div class="container section-image-left">
+            <div style="order: 2;">
+                <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&q=80&w=800" alt="Technology" class="section-img">
+            </div>
+            <div style="order: 1;">
+                <h2>Cutting-Edge Technology</h2>
+                <p>We invest in the future of medicine. Our robotic surgery suite and advanced imaging center allow for minimally invasive procedures and accurate diagnoses.</p>
+                <ul style="list-style: none; margin-bottom: 2rem;">
+                    <li style="margin-bottom: 10px;">✅ AI-Powered Diagnostics</li>
+                    <li style="margin-bottom: 10px;">✅ Telemedicine Consultations</li>
+                    <li style="margin-bottom: 10px;">✅ Personalized Genomic Medicine</li>
+                </ul>
+                <a href="services.html" class="btn btn-primary">Explore Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 7: Meet Our Specialists -->
+    <section class="section" style="background-color: var(--card-bg);">
+        <div class="container">
+            <div class="text-center mb-50">
+                <h2>Meet Our Specialists</h2>
+                <p>Our world-class team of medical professionals is here to provide you with the best care.</p>
+            </div>
+            <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; justify-content: center; justify-items: center;">
+                <div class="feature-card text-center" style="width: 100%; max-width: 350px; display: flex; flex-direction: column; align-items: center;">
+                    <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&q=80&w=400" alt="Doctor" style="width: 150px; height: 150px; border-radius: 50%; object-fit: cover; margin-bottom: 20px; border: 4px solid var(--primary-color);">
+                    <h3>Dr. James Wilson</h3>
+                    <p style="color: var(--primary-color); font-weight: 600;">Chief of Cardiology</p>
+                    <p>Over 20 years of experience in complex heart surgeries and preventive care.</p>
+                </div>
+                <div class="feature-card text-center" style="width: 100%; max-width: 350px; display: flex; flex-direction: column; align-items: center;">
+                    <img src="https://images.unsplash.com/photo-1527613426441-4da17471b66d?auto=format&fit=crop&q=80&w=400" alt="Doctor" style="width: 150px; height: 150px; border-radius: 50%; object-fit: cover; margin-bottom: 20px; border: 4px solid var(--primary-color);">
+                    <h3>Dr. Elena Rodriguez</h3>
+                    <p style="color: var(--primary-color); font-weight: 600;">Pediatric Specialist</p>
+                    <p>Dedicated to providing compassionate and comprehensive care for your children.</p>
+                </div>
+                <div class="feature-card text-center" style="width: 100%; max-width: 350px; display: flex; flex-direction: column; align-items: center;">
+                    <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&q=80&w=400" alt="Doctor" style="width: 150px; height: 150px; border-radius: 50%; object-fit: cover; margin-bottom: 20px; border: 4px solid var(--primary-color);">
+                    <h3>Dr. Michael Abidi</h3>
+                    <p style="color: var(--primary-color); font-weight: 600;">Neurosurgeon</p>
+                    <p>Expert in minimally invasive brain surgery and advanced neurological disorders.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 8: Advanced Medical Tech Deep-Dive -->
+    <section class="section">
+        <div class="container section-image-left">
+            <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&q=80&w=800" alt="Surgery" class="section-img">
+            <div>
+                <h2>Next-Gen Surgical Robotics</h2>
+                <p>We are proud to feature the latest in robotic-assisted surgery, allowing for unprecedented precision and faster recovery times.</p>
+                <div style="margin-top: 20px;">
+                    <div style="display: flex; gap: 15px; margin-bottom: 20px;">
+                        <span style="font-size: 2rem;">🔬</span>
+                        <div>
+                            <h4>Micro-Precision</h4>
+                            <p>Movements calculated to the millimeter for the most delicate procedures.</p>
+                        </div>
+                    </div>
+                    <div style="display: flex; gap: 15px;">
+                        <span style="font-size: 2rem;">⚡</span>
+                        <div>
+                            <h4>Rapid Recovery</h4>
+                            <p>Minimally invasive techniques lead to significantly shorter hospital stays.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 9: FAQ -->
+    <section class="section" style="background-color: var(--card-bg);">
+        <div class="container" style="max-width: 800px;">
+            <div class="text-center mb-50">
+                <h2>Patient FAQ</h2>
+                <p>Common questions to help you prepare for your visit.</p>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">How do I book an appointment? <span class="faq-toggle">+</span></div>
+                    <div class="faq-answer">You can book directly through our website using the "Book Appointment" button or through the Patient Dashboard after logging in.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">What insurance plans do you accept? <span class="faq-toggle">+</span></div>
+                    <div class="faq-answer">We accept most major insurance providers. Please check our "Insurance" page or contact our billing department for a specific list.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">How can I access my lab results? <span class="faq-toggle">+</span></div>
+                    <div class="faq-answer">Results are typically uploaded to your secure Patient Dashboard within 24-48 hours of your visit. You will receive an email notification once they are ready.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 10: Latest News -->
+    <section class="section">
+        <div class="container">
+            <div class="flex justify-between items-center mb-50">
+                <h2>Latest Health News</h2>
+                <a href="blog.html" class="btn btn-outline">Read All Articles</a>
+            </div>
+            <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+                <div class="feature-card">
+                    <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&q=80&w=800" alt="Yoga" style="width: 100%; border-radius: 10px; margin-bottom: 20px; height: 180px; object-fit: cover;">
+                    <span style="font-size: 0.8rem; color: var(--primary-color); font-weight: 600;">WELLNESS</span>
+                    <h3 style="margin: 10px 0;">5 Tips for Better Heart Health</h3>
+                    <p>Small changes in your daily routine can make a massive difference in your cardiovascular wellbeing.</p>
+                    <a href="#" style="color: var(--primary-color); font-weight: 600; text-decoration: none; display: inline-block; margin-top: 15px;">Read More →</a>
+                </div>
+                <div class="feature-card">
+                    <img src="https://images.unsplash.com/photo-1559757175-5700dde675bc?auto=format&fit=crop&q=80&w=800" alt="Nutrition" style="width: 100%; border-radius: 10px; margin-bottom: 20px; height: 180px; object-fit: cover;">
+                    <span style="font-size: 0.8rem; color: var(--primary-color); font-weight: 600;">NUTRITION</span>
+                    <h3 style="margin: 10px 0;">The Future of Digital Medicine</h3>
+                    <p>How telehealth and AI-driven diagnostics are transforming the way patients interact with doctors.</p>
+                    <a href="#" style="color: var(--primary-color); font-weight: 600; text-decoration: none; display: inline-block; margin-top: 15px;">Read More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer style="background-color: var(--accent-color); color: white; padding: 60px 0;">
+        <div class="container">
+            <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px;">
+                <div>
+                    <a href="index.html" class="logo-container" style="margin-bottom: 20px;">
+                        <img src="assets/logo.svg" alt="MediFlow Logo" class="logo-img">
+                        <h2 style="color: white; margin: 0;">MediFlow</h2>
+                    </a>
+                    <p style="color: rgba(255,255,255,0.7);">Your health, our priority. Delivering excellence in healthcare since 2010.</p>
+                </div>
+                <div>
+                    <h3 style="color: white;">Quick Links</h3>
+                    <ul style="list-style: none;">
+                        <li><a href="about.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">About Us</a></li>
+                        <li><a href="services.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">Services</a></li>
+                        <li><a href="pricing.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">Pricing</a></li>
+                        <li><a href="blog.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">Blog</a></li>
+                        <li><a href="contact.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 style="color: white;">Contact Info</h3>
+                    <p style="color: rgba(255,255,255,0.7);">📍 123 Medical Dr, Health City<br>📞 (555) 123-4567<br>✉️ contact@mediflow.com</p>
+                </div>
+                <div>
+                    <h3 style="color: white;">Newsletter</h3>
+                    <p style="color: rgba(255,255,255,0.7); margin-bottom: 15px;">Get the latest health updates and medical news delivered to your preferred platform.</p>
+                    <div style="display: flex; background: rgba(255,255,255,0.1); border-radius: 8px; padding: 5px;">
+                        <input type="email" placeholder="Your Email" style="flex: 1; padding: 10px; border: none; background: transparent; color: white; outline: none;">
+                        <button style="background: var(--primary-color); border: none; color: white; padding: 0 15px; border-radius: 6px; cursor: pointer;">→</button>
+                    </div>
+                </div>
+            </div>
+            <hr style="margin: 40px 0; border: 0; border-top: 1px solid rgba(255,255,255,0.1);">
+            <p class="text-center" style="margin: 0; color: rgba(255,255,255,0.5);">&copy; 2026 MediFlow Medical Platform. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        // Simple FAQ Toggle
+        document.querySelectorAll('.faq-question').forEach(button => {
+            button.addEventListener('click', () => {
+                const item = button.parentElement;
+                item.classList.toggle('active');
+                button.querySelector('.faq-toggle').textContent = item.classList.contains('active') ? '-' : '+';
+            });
+        });
+    </script>
+</body>
+</html>

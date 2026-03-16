@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediFlow | Home 2</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        .hero-2 {
+            min-height: 90vh;
+            padding-top: 120px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+            background-color: var(--card-bg);
+        }
+
+        .hero-2 h1 {
+            font-size: clamp(2.5rem, 5vw, 3.5rem);
+            line-height: 1.2;
+        }
+
+        .hero-2 img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            border-radius: 30px;
+            box-shadow: var(--shadow);
+        }
+
+        @media (max-width: 768px) {
+            .hero-2 {
+                grid-template-columns: 1fr;
+                text-align: center;
+                padding-top: 100px;
+            }
+            .hero-2 img {
+                height: 300px;
+                order: -1;
+            }
+            .hero-btns {
+                justify-content: center;
+            }
+        }
+
+        .hero-btns {
+            display: flex;
+            gap: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="container nav-content">
+            <a href="index.html" class="logo-container">
+                <img src="assets/logo.svg" alt="MediFlow Logo" class="logo-img">
+                <span class="logo">MediFlow</span>
+            </a>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home 1</a></li>
+                    <li><a href="home2.html" class="active">Home 2</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="dashboard.html" class="btn btn-primary" style="padding: 8px 15px; color: white;">Dashboard</a></li>
+                </ul>
+                <button class="theme-toggle" id="theme-toggle-btn">🌙</button>
+                <div class="hamburger">☰</div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="section" style="padding-bottom: 0;">
+        <div class="container hero-2">
+            <div>
+                <h1>Your Health, <br><span style="color: var(--primary-color);">Simplified</span> and Accessible.</h1>
+                <p>Experience healthcare that puts you first. Our platform connects you with leading medical experts and local clinics in just a few clicks.</p>
+                <div class="hero-btns">
+                    <a href="#" class="btn btn-primary">Find a Doctor</a>
+                    <a href="#" class="btn btn-secondary">Learn More</a>
+                </div>
+            </div>
+            <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&q=80&w=1000" alt="Medical Hero">
+        </div>
+    </header>
+
+    <!-- 5 More Sections for Home 2 -->
+    
+    <!-- Section 2: Services Preview (Image Section 1) -->
+    <section class="section">
+        <div class="container" style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;">
+            <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&q=80&w=800" alt="Care" style="width: 100%; border-radius: 20px; box-shadow: var(--shadow);">
+            <div>
+                <h2>Comprehensive Specialized Care</h2>
+                <p>We provide a wide range of medical services tailored to your specific needs. From pediatrics to oncology, our specialists are here for you.</p>
+                <div class="grid" style="grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 20px;">
+                    <div>
+                        <h4 style="color: var(--primary-color);">Pediatrics</h4>
+                        <p style="font-size: 0.9rem;">Expert care for your little ones.</p>
+                    </div>
+                    <div>
+                        <h4 style="color: var(--primary-color);">Cardiology</h4>
+                        <p style="font-size: 0.9rem;">Heart health you can trust.</p>
+                    </div>
+                    <div>
+                        <h4 style="color: var(--primary-color);">Neurology</h4>
+                        <p style="font-size: 0.9rem;">Advanced brain & nerve care.</p>
+                    </div>
+                    <div>
+                        <h4 style="color: var(--primary-color);">Dentistry</h4>
+                        <p style="font-size: 0.9rem;">Smiling bright with expert care.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: App Features (Image Section 2) -->
+    <section class="section" style="background-color: var(--card-bg);">
+        <div class="container" style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;">
+            <div style="order: 2;">
+                <img src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&q=80&w=800" alt="Tech" style="width: 100%; border-radius: 20px; box-shadow: var(--shadow);">
+            </div>
+            <div style="order: 1;">
+                <h2>Healthcare in Your Pocket</h2>
+                <p>Download the MediFlow app to manage appointments, view records, and message your care team anytime, anywhere.</p>
+                <ul style="list-style: none; margin: 20px 0;">
+                    <li style="margin-bottom: 8px;">✅ Instant Lab Results</li>
+                    <li style="margin-bottom: 8px;">✅ Prescription Refills</li>
+                    <li style="margin-bottom: 8px;">✅ Video Consultations</li>
+                </ul>
+                <div class="flex gap-10">
+                    <div style="background: black; color: white; padding: 10px 20px; border-radius: 10px; cursor: pointer;">App Store</div>
+                    <div style="background: black; color: white; padding: 10px 20px; border-radius: 10px; cursor: pointer;">Play Store</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Mission -->
+    <section class="section">
+        <div class="container text-center">
+            <h2 style="max-width: 800px; margin: 0 auto 30px;">Our Mission: To provide accessible, high-quality healthcare that empowers every individual.</h2>
+            <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 50px;">
+                <div style="padding: 30px; background: var(--bg-color); border: 1px solid var(--border-color); border-radius: 15px; display: flex; flex-direction: column; align-items: center;">
+                    <img src="https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?auto=format&fit=crop&q=80&w=200&h=200" alt="Compassion" style="width: 80px; height: 80px; border-radius: 50%; object-fit: cover; margin-bottom: 20px;">
+                    <h3>Compassion</h3>
+                    <p>Treating every patient with the dignity and empathy they deserve.</p>
+                </div>
+                <div style="padding: 30px; background: var(--bg-color); border: 1px solid var(--border-color); border-radius: 15px; display: flex; flex-direction: column; align-items: center;">
+                    <img src="https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&q=80&w=200&h=200" alt="Innovation" style="width: 80px; height: 80px; border-radius: 50%; object-fit: cover; margin-bottom: 20px;">
+                    <h3>Innovation</h3>
+                    <p>Embracing new technologies to stay at the forefront of medical science.</p>
+                </div>
+                <div style="padding: 30px; background: var(--bg-color); border: 1px solid var(--border-color); border-radius: 15px; display: flex; flex-direction: column; align-items: center;">
+                    <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&q=80&w=200&h=200" alt="Integrity" style="width: 80px; height: 80px; border-radius: 50%; object-fit: cover; margin-bottom: 20px;">
+                    <h3>Integrity</h3>
+                    <p>Maintaining the highest standards of ethics and professionalism.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Partners -->
+    <section class="section" style="background-color: var(--primary-color); color: white;">
+        <div class="container text-center">
+            <h2 style="color: white; margin-bottom: 40px;">Trusted by Lead Organizations</h2>
+            <div class="flex justify-center items-center gap-30" style="flex-wrap: wrap; opacity: 0.8;">
+                <img src="https://images.unsplash.com/photo-1512678080530-7760d81faba6?auto=format&fit=crop&q=80&w=200&h=100" alt="Partner 1" style="width: 120px; border-radius: 8px;">
+                <img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?auto=format&fit=crop&q=80&w=200&h=100" alt="Partner 2" style="width: 120px; border-radius: 8px;">
+                <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&q=80&w=200&h=100" alt="Partner 3" style="width: 120px; border-radius: 8px;">
+                <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&q=80&w=200&h=100" alt="Partner 4" style="width: 120px; border-radius: 8px;">
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Our Achievements -->
+    <section class="section">
+        <div class="container">
+            <div class="text-center mb-50">
+                <h2>Our Global Recognition</h2>
+                <p>We take pride in our commitment to medical excellence and patient safety.</p>
+            </div>
+            <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 40px; text-align: center; justify-items: center;">
+                <div style="width: 100%; display: flex; flex-direction: column; align-items: center;">
+                    <img src="https://images.unsplash.com/photo-1578496480240-32d3e0c04525?auto=format&fit=crop&q=80&w=200" alt="Award 1" style="width: 100px; height: 100px; object-fit: cover; border-radius: 50%; margin-bottom: 20px; border: 3px solid var(--primary-color);">
+                    <h4>Best Hospital 2025</h4>
+                    <p style="font-size: 0.9rem;">Health Excellence Awards</p>
+                </div>
+                <div style="width: 100%; display: flex; flex-direction: column; align-items: center;">
+                    <img src="https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&q=80&w=200" alt="Award 2" style="width: 100px; height: 100px; object-fit: cover; border-radius: 50%; margin-bottom: 20px; border: 3px solid var(--primary-color);">
+                    <h4>Safe Care Platinum</h4>
+                    <p style="font-size: 0.9rem;">International Safety Board</p>
+                </div>
+                <div style="width: 100%; display: flex; flex-direction: column; align-items: center;">
+                    <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=200" alt="Award 3" style="width: 100px; height: 100px; object-fit: cover; border-radius: 50%; margin-bottom: 20px; border: 3px solid var(--primary-color);">
+                    <h4>Innovation Pioneer</h4>
+                    <p style="font-size: 0.9rem;">Global Health Tech Summit</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 7: Success Stories -->
+    <section class="section" style="background-color: var(--card-bg);">
+        <div class="container" style="display: grid; grid-template-columns: 1fr 1.5fr; gap: 60px; align-items: center;">
+            <img src="https://images.unsplash.com/photo-1550831107-1553da8c8464?auto=format&fit=crop&q=80&w=800" alt="Case Study" style="width: 100%; border-radius: 20px; box-shadow: var(--shadow); height: 500px; object-fit: cover;">
+            <div>
+                <span style="color: var(--primary-color); font-weight: 700; letter-spacing: 1px;">PATIENT OUTCOMES</span>
+                <h2 style="margin: 15px 0;">Hope Restored: Robert's Journey</h2>
+                <p>After a sports injury threatened his mobility, Robert turned to our Physical Therapy team. Today, he's back to running marathons.</p>
+                <blockquote style="border-left: 4px solid var(--primary-color); padding-left: 20px; margin: 30px 0; font-style: italic;">
+                    "The personalized attention and advanced rehabilitation techniques at MediFlow changed everything. I never thought I'd run again, but here I am."
+                </blockquote>
+                <div class="flex gap-20" style="margin-top: 30px;">
+                    <div>
+                        <h3 style="color: var(--primary-color);">6 Months</h3>
+                        <p style="font-size: 0.8rem;">Total Recovery</p>
+                    </div>
+                    <div>
+                        <h3 style="color: var(--primary-color);">100%</h3>
+                        <p style="font-size: 0.8rem;">Mobility Restored</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 8: Wellness Packages -->
+    <section class="section">
+        <div class="container">
+            <div class="text-center mb-50">
+                <h2>Health Checkup Packages</h2>
+                <p>Proactive care designed for every lifestyle and age group.</p>
+            </div>
+            <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+                <div style="padding: 40px; border-radius: 20px; border: 1px solid var(--border-color); background: var(--bg-color); position: relative; overflow: hidden;">
+                    <h3 style="margin-bottom: 10px;">Essential Wellness</h3>
+                    <p style="font-size: 2.5rem; font-weight: 800; margin-bottom: 20px;">$99</p>
+                    <ul style="list-style: none; margin-bottom: 30px;">
+                        <li style="margin-bottom: 10px;">✅ Full Blood Count</li>
+                        <li style="margin-bottom: 10px;">✅ Physical Examination</li>
+                        <li style="margin-bottom: 10px;">✅ BMI Analysis</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary" style="width: 100%; display: block; text-align: center;">Choose Package</a>
+                </div>
+                <div style="padding: 40px; border-radius: 20px; border: 2px solid var(--primary-color); background: var(--card-bg); position: relative; overflow: hidden; transform: scale(1.05);">
+                    <div style="background: var(--primary-color); color: white; position: absolute; top: 20px; right: -30px; padding: 5px 40px; transform: rotate(45deg); font-size: 0.7rem; font-weight: 700;">POPULAR</div>
+                    <h3 style="margin-bottom: 10px;">Executive Gold</h3>
+                    <p style="font-size: 2.5rem; font-weight: 800; margin-bottom: 20px;">$299</p>
+                    <ul style="list-style: none; margin-bottom: 30px;">
+                        <li style="margin-bottom: 10px;">✅ All Essential Features</li>
+                        <li style="margin-bottom: 10px;">✅ Cardiac Stress Test</li>
+                        <li style="margin-bottom: 10px;">✅ Ultrasound Imaging</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary" style="width: 100%; display: block; text-align: center;">Choose Package</a>
+                </div>
+                <div style="padding: 40px; border-radius: 20px; border: 1px solid var(--border-color); background: var(--bg-color);">
+                    <h3 style="margin-bottom: 10px;">Comprehensive Pro</h3>
+                    <p style="font-size: 2.5rem; font-weight: 800; margin-bottom: 20px;">$499</p>
+                    <ul style="list-style: none; margin-bottom: 30px;">
+                        <li style="margin-bottom: 10px;">✅ All Gold Features</li>
+                        <li style="margin-bottom: 10px;">✅ Full MRI Scan</li>
+                        <li style="margin-bottom: 10px;">✅ Genetic Screening</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary" style="width: 100%; display: block; text-align: center;">Choose Package</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 9: Virtual Tour -->
+    <section class="section" style="background-color: var(--accent-color); color: white;">
+        <div class="container text-center">
+            <h2 style="color: white; margin-bottom: 20px;">Step Inside Our Modern Facility</h2>
+            <p style="max-width: 600px; margin: 0 auto 40px; color: rgba(255,255,255,0.8);">Experience the comfort and technology of MediFlow from the comfort of your home. Our clinics are designed for your peace of mind.</p>
+            <div class="grid" style="grid-template-columns: repeat(3, 1fr); gap: 20px;">
+                <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=400" alt="Lobby" style="width: 100%; border-radius: 10px; height: 200px; object-fit: cover;">
+                <img src="https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&q=80&w=400" alt="Lab" style="width: 100%; border-radius: 10px; height: 200px; object-fit: cover;">
+                <img src="https://images.unsplash.com/photo-1519494140681-8b17d830a3e9?auto=format&fit=crop&q=80&w=400" alt="Room" style="width: 100%; border-radius: 10px; height: 200px; object-fit: cover;">
+            </div>
+            <a href="#" class="btn btn-outline" style="margin-top: 40px; border-color: white; color: white;">Start Full Virtual Tour</a>
+        </div>
+    </section>
+
+    <!-- Section 6: Newsletter -->
+    <section class="section">
+        <div class="container text-center">
+            <div style="max-width: 600px; margin: 0 auto;">
+                <h2>Stay Updated</h2>
+                <p>Join our newsletter for health tips, news, and platform updates.</p>
+                <form class="flex gap-10" style="margin-top: 30px;">
+                    <input type="email" placeholder="Your Email Address" style="flex: 1; padding: 15px; border-radius: 8px; border: 1px solid var(--border-color); background: var(--card-bg); color: var(--text-color);">
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer style="background-color: var(--accent-color); color: white; padding: 60px 0;">
+        <div class="container">
+            <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px;">
+                <div>
+                    <a href="index.html" class="logo-container" style="margin-bottom: 20px;">
+                        <img src="assets/logo.svg" alt="MediFlow Logo" class="logo-img">
+                        <h2 style="color: white; margin: 0;">MediFlow</h2>
+                    </a>
+                    <p style="color: rgba(255,255,255,0.7);">Your health, our priority. Delivering excellence in healthcare since 2010.</p>
+                </div>
+                <div>
+                    <h3 style="color: white;">Quick Links</h3>
+                    <ul style="list-style: none;">
+                        <li><a href="about.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">About Us</a></li>
+                        <li><a href="services.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">Services</a></li>
+                        <li><a href="pricing.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">Pricing</a></li>
+                        <li><a href="blog.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">Blog</a></li>
+                        <li><a href="contact.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 style="color: white;">Contact Info</h3>
+                    <p style="color: rgba(255,255,255,0.7);">📍 123 Medical Dr, Health City<br>📞 (555) 123-4567<br>✉️ contact@mediflow.com</p>
+                </div>
+                <div>
+                    <h3 style="color: white;">Newsletter</h3>
+                    <p style="color: rgba(255,255,255,0.7); margin-bottom: 15px;">Get the latest health updates and medical news delivered to your preferred platform.</p>
+                    <div style="display: flex; background: rgba(255,255,255,0.1); border-radius: 8px; padding: 5px;">
+                        <input type="email" placeholder="Your Email" style="flex: 1; padding: 10px; border: none; background: transparent; color: white; outline: none;">
+                        <button style="background: var(--primary-color); border: none; color: white; padding: 0 15px; border-radius: 6px; cursor: pointer;">→</button>
+                    </div>
+                </div>
+            </div>
+            <hr style="margin: 40px 0; border: 0; border-top: 1px solid rgba(255,255,255,0.1);">
+            <p class="text-center" style="margin: 0; color: rgba(255,255,255,0.5);">&copy; 2026 MediFlow Medical Platform. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
